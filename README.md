@@ -11,7 +11,7 @@ Computer Science and Technology undergraduate at Sabaragamuwa University of Sri 
 
 ## 🚀 Featured Projects
 - **[Sinhala Voice-Driven POS System](https://github.com/DahamiThennakoon/Sinhala-Voice-Driven-POS-System)**: add sales to a POS cart by speaking Sinhala (Flask, React, Faster-Whisper, Ollama)
-- **Melody Mart**: full-stack marketplace to buy, sell and rent musical instruments (React, TypeScript, Node.js, MongoDB)
+- **[Melody Mart](https://github.com/DahamiThennakoon/Melody_Mart)**: full-stack marketplace to buy, sell and rent musical instruments (React, TypeScript, Node.js, MongoDB)
 
 ## 📫 Contact
 - Email: thennakoondahami@gmail.com
